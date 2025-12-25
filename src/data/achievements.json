@@ -1,0 +1,139 @@
+{
+    "achievements": [
+        {
+            "id": "first_step",
+            "title": "Первый шаг",
+            "description": "Прошел диагностику навыков",
+            "icon": "🎯",
+            "condition": "diagnostic_complete",
+            "xpReward": 100,
+            "rarity": "common"
+        },
+        {
+            "id": "quest_beginner",
+            "title": "Искатель",
+            "description": "Выполни 3 квеста",
+            "icon": "⚔️",
+            "condition": "quests_3",
+            "xpReward": 150,
+            "rarity": "common"
+        },
+        {
+            "id": "quest_master",
+            "title": "Мастер квестов",
+            "description": "Выполни 10 квестов",
+            "icon": "🏆",
+            "condition": "quests_10",
+            "xpReward": 500,
+            "rarity": "epic"
+        },
+        {
+            "id": "reflector",
+            "title": "Философ",
+            "description": "Сделай 5 записей в журнале",
+            "icon": "📚",
+            "condition": "journal_5",
+            "xpReward": 200,
+            "rarity": "uncommon"
+        },
+        {
+            "id": "streak_3",
+            "title": "Постоянство",
+            "description": "Веди журнал 3 дня подряд",
+            "icon": "🔥",
+            "condition": "streak_3",
+            "xpReward": 150,
+            "rarity": "uncommon"
+        },
+        {
+            "id": "streak_7",
+            "title": "Недельный марафон",
+            "description": "Веди журнал 7 дней подряд",
+            "icon": "💪",
+            "condition": "streak_7",
+            "xpReward": 350,
+            "rarity": "rare"
+        },
+        {
+            "id": "quiz_starter",
+            "title": "Эрудит",
+            "description": "Пройди GIS-викторину",
+            "icon": "🧠",
+            "condition": "quiz_complete",
+            "xpReward": 100,
+            "rarity": "common"
+        },
+        {
+            "id": "quiz_perfect",
+            "title": "Гений ГИС",
+            "description": "Набери 100% в викторине",
+            "icon": "🌟",
+            "condition": "quiz_perfect",
+            "xpReward": 300,
+            "rarity": "rare"
+        },
+        {
+            "id": "focus_master",
+            "title": "Мастер фокуса",
+            "description": "Заверши 5 помидорных сессий",
+            "icon": "🍅",
+            "condition": "pomodoro_5",
+            "xpReward": 250,
+            "rarity": "uncommon"
+        },
+        {
+            "id": "level_5",
+            "title": "Прокачанный",
+            "description": "Достигни 5 уровня",
+            "icon": "⬆️",
+            "condition": "level_5",
+            "xpReward": 500,
+            "rarity": "epic"
+        },
+        {
+            "id": "all_skills_balanced",
+            "title": "Баланс",
+            "description": "Все навыки выше 5 баллов",
+            "icon": "⚖️",
+            "condition": "all_skills_5",
+            "xpReward": 400,
+            "rarity": "rare"
+        },
+        {
+            "id": "night_owl",
+            "title": "Ночная сова",
+            "description": "Сделай запись после 23:00",
+            "icon": "🦉",
+            "condition": "night_journal",
+            "xpReward": 50,
+            "rarity": "common"
+        }
+    ],
+    "rarityColors": {
+        "common": {
+            "bg": "#4b5563",
+            "border": "#6b7280",
+            "label": "Обычное"
+        },
+        "uncommon": {
+            "bg": "#16a34a",
+            "border": "#22c55e",
+            "label": "Необычное"
+        },
+        "rare": {
+            "bg": "#2563eb",
+            "border": "#3b82f6",
+            "label": "Редкое"
+        },
+        "epic": {
+            "bg": "#9333ea",
+            "border": "#a855f7",
+            "label": "Эпическое"
+        },
+        "legendary": {
+            "bg": "#ea580c",
+            "border": "#f97316",
+            "label": "Легендарное"
+        }
+    }
+}

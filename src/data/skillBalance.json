@@ -1,0 +1,98 @@
+{
+    "correlations": {
+        "negative": [
+            {
+                "skill1": "Reflection",
+                "skill2": "Focus",
+                "factor": 0.3,
+                "description": "Склонность к рефлексии часто снижает способность к глубокому фокусу — мозг переключается на анализ"
+            },
+            {
+                "skill1": "Communication",
+                "skill2": "Critical-Thinking",
+                "factor": 0.25,
+                "description": "Коммуникаторы часто приоритизируют согласие над критическим анализом"
+            },
+            {
+                "skill1": "Adaptability",
+                "skill2": "Self-Management",
+                "factor": 0.2,
+                "description": "Высокая адаптивность может снижать приверженность к планам и рутинам"
+            }
+        ],
+        "positive": [
+            {
+                "skill1": "Self-Management",
+                "skill2": "Focus",
+                "factor": 0.15,
+                "description": "Дисциплина поддерживает способность концентрироваться"
+            },
+            {
+                "skill1": "Critical-Thinking",
+                "skill2": "Reflection",
+                "factor": 0.1,
+                "description": "Аналитический склад ума способствует рефлексии"
+            }
+        ]
+    },
+    "balanceRules": {
+        "maxTotal": 48,
+        "maxSingleSkill": 9,
+        "minSingleSkill": 2,
+        "description": "Сумма всех 6 навыков не может превышать 48 (в среднем 8), максимум одного навыка = 9"
+    },
+    "archetypes": [
+        {
+            "id": "analyst",
+            "name": "Аналитик",
+            "description": "Сильный критик с глубокой рефлексией, но сложности с коммуникацией",
+            "strengths": [
+                "Critical-Thinking",
+                "Reflection"
+            ],
+            "weaknesses": [
+                "Communication",
+                "Adaptability"
+            ]
+        },
+        {
+            "id": "communicator",
+            "name": "Коммуникатор",
+            "description": "Отличные навыки общения и адаптации, но поверхностный анализ",
+            "strengths": [
+                "Communication",
+                "Adaptability"
+            ],
+            "weaknesses": [
+                "Critical-Thinking",
+                "Focus"
+            ]
+        },
+        {
+            "id": "executor",
+            "name": "Исполнитель",
+            "description": "Высокая дисциплина и фокус, но сложности с адаптацией",
+            "strengths": [
+                "Self-Management",
+                "Focus"
+            ],
+            "weaknesses": [
+                "Adaptability",
+                "Reflection"
+            ]
+        },
+        {
+            "id": "innovator",
+            "name": "Инноватор",
+            "description": "Гибкий и рефлексивный, но слабая дисциплина",
+            "strengths": [
+                "Adaptability",
+                "Reflection"
+            ],
+            "weaknesses": [
+                "Self-Management",
+                "Focus"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,93 @@
+{
+    "levels": [
+        {
+            "level": 1,
+            "xpRequired": 0,
+            "title": "Новичок",
+            "icon": "🌱",
+            "color": "#6b7280",
+            "unlocks": [
+                "Dashboard",
+                "Диагностика",
+                "Квесты"
+            ],
+            "description": "Начни путь развития мета-навыков"
+        },
+        {
+            "level": 2,
+            "xpRequired": 500,
+            "title": "Ученик",
+            "icon": "📚",
+            "color": "#22c55e",
+            "unlocks": [
+                "Журнал рефлексии",
+                "Pomodoro Timer"
+            ],
+            "description": "Доступ к инструментам рефлексии и фокусировки"
+        },
+        {
+            "level": 3,
+            "xpRequired": 1000,
+            "title": "Практик",
+            "icon": "⚡",
+            "color": "#3b82f6",
+            "unlocks": [
+                "GIS Quiz",
+                "Достижения"
+            ],
+            "description": "Проверяй знания и собирай награды"
+        },
+        {
+            "level": 4,
+            "xpRequired": 2000,
+            "title": "Адепт",
+            "icon": "🔮",
+            "color": "#a855f7",
+            "unlocks": [
+                "Co-op Mode",
+                "Базовые Duo Challenges"
+            ],
+            "description": "Найди партнера для взаимного обучения"
+        },
+        {
+            "level": 5,
+            "xpRequired": 3500,
+            "title": "Мастер",
+            "icon": "🏆",
+            "color": "#f59e0b",
+            "unlocks": [
+                "Продвинутые Duo Challenges",
+                "XP-бустер x1.2"
+            ],
+            "description": "Полный доступ ко всем функциям портала"
+        },
+        {
+            "level": 6,
+            "xpRequired": 5000,
+            "title": "Эксперт",
+            "icon": "💎",
+            "color": "#06b6d4",
+            "unlocks": [
+                "Статус 'Ментор'",
+                "Приоритет в Co-op"
+            ],
+            "description": "Помогай другим расти — получай бонусы"
+        },
+        {
+            "level": 7,
+            "xpRequired": 7500,
+            "title": "Легенда",
+            "icon": "👑",
+            "color": "#ec4899",
+            "unlocks": [
+                "Эксклюзивные квесты",
+                "XP-бустер x1.5"
+            ],
+            "description": "Элитный статус для топ-студентов"
+        }
+    ],
+    "xpBoosts": {
+        "level5": 1.2,
+        "level7": 1.5
+    }
+}

@@ -1,0 +1,229 @@
+{
+    "archetypes": {
+        "analyst": {
+            "name": "Аналитик",
+            "icon": "🧠",
+            "color": "#a855f7"
+        },
+        "communicator": {
+            "name": "Коммуникатор",
+            "icon": "💬",
+            "color": "#06b6d4"
+        },
+        "executor": {
+            "name": "Исполнитель",
+            "icon": "🎯",
+            "color": "#22c55e"
+        },
+        "innovator": {
+            "name": "Инноватор",
+            "icon": "💡",
+            "color": "#f59e0b"
+        },
+        "balanced": {
+            "name": "Универсал",
+            "icon": "⚖️",
+            "color": "#3b82f6"
+        }
+    },
+    "teamSynergy": {
+        "analyst_communicator": {
+            "synergy": 95,
+            "reason": "Идеальный тандем: глубокий анализ + презентация результатов"
+        },
+        "executor_innovator": {
+            "synergy": 90,
+            "reason": "Отлично: дисциплина + креатив"
+        },
+        "analyst_executor": {
+            "synergy": 80,
+            "reason": "Сильная связка: стратегия + реализация"
+        },
+        "communicator_innovator": {
+            "synergy": 85,
+            "reason": "Хорошее сочетание: адаптация + продвижение идей"
+        }
+    },
+    "mockUsers": [
+        {
+            "id": "user_1",
+            "name": "Алексей К.",
+            "avatar": "🧑‍💻",
+            "level": 7,
+            "archetype": "analyst",
+            "faculty": "ФМЭиИТ",
+            "specialization": "ГИС и дистанционное зондирование",
+            "skills": {
+                "Self-Management": 8,
+                "Focus": 6,
+                "Communication": 4,
+                "Critical-Thinking": 9,
+                "Reflection": 5,
+                "Adaptability": 7
+            },
+            "interests": [
+                "Python",
+                "QGIS",
+                "Machine Learning",
+                "Дроны"
+            ],
+            "status": "looking_for_hackathon",
+            "statusText": "Ищу команду на хакатон ГИС 2025",
+            "bio": "Backend-разработчик, пишу на Python. Нужен фронтендер для проекта по визуализации геоданных."
+        },
+        {
+            "id": "user_2",
+            "name": "Мария С.",
+            "avatar": "👩‍🎓",
+            "level": 5,
+            "archetype": "communicator",
+            "faculty": "ФМЭиИТ",
+            "specialization": "Программное обеспечение",
+            "skills": {
+                "Self-Management": 5,
+                "Focus": 4,
+                "Communication": 9,
+                "Critical-Thinking": 6,
+                "Reflection": 8,
+                "Adaptability": 7
+            },
+            "interests": [
+                "React",
+                "UI/UX",
+                "Figma",
+                "Презентации"
+            ],
+            "status": "looking_for_mentor",
+            "statusText": "Нужна помощь с PostGIS",
+            "bio": "Фронтенд-разработчик. Хочу прокачать навыки работы с пространственными БД. Могу помочь с React и дизайном."
+        },
+        {
+            "id": "user_3",
+            "name": "Дамир Т.",
+            "avatar": "🧑‍🔬",
+            "level": 9,
+            "archetype": "executor",
+            "faculty": "Физмат",
+            "specialization": "Прикладная математика",
+            "skills": {
+                "Self-Management": 9,
+                "Focus": 10,
+                "Communication": 3,
+                "Critical-Thinking": 10,
+                "Reflection": 6,
+                "Adaptability": 5
+            },
+            "interests": [
+                "Алгоритмы",
+                "Статистика",
+                "R",
+                "LaTeX"
+            ],
+            "status": "looking_for_project",
+            "statusText": "Готов к сложным задачам",
+            "bio": "Математик. Интересует применение мат. моделей в ГИС. Ищу проект для дипломной работы."
+        },
+        {
+            "id": "user_4",
+            "name": "Айгуль М.",
+            "avatar": "👩‍💼",
+            "level": 6,
+            "archetype": "innovator",
+            "faculty": "ФМЭиИТ",
+            "specialization": "ГИС",
+            "skills": {
+                "Self-Management": 7,
+                "Focus": 5,
+                "Communication": 8,
+                "Critical-Thinking": 7,
+                "Reflection": 9,
+                "Adaptability": 8
+            },
+            "interests": [
+                "ArcGIS",
+                "Картография",
+                "Экология",
+                "Полевые исследования"
+            ],
+            "status": "looking_for_review",
+            "statusText": "Ищу Code Review партнера",
+            "bio": "Работаю с ArcGIS Pro. Хочу перейти на Open Source стек (QGIS/Python). Ищу наставника."
+        },
+        {
+            "id": "user_5",
+            "name": "Тимур Б.",
+            "avatar": "🧑‍🚀",
+            "level": 4,
+            "archetype": "innovator",
+            "faculty": "ФМЭиИТ",
+            "specialization": "Программное обеспечение",
+            "skills": {
+                "Self-Management": 4,
+                "Focus": 3,
+                "Communication": 6,
+                "Critical-Thinking": 5,
+                "Reflection": 4,
+                "Adaptability": 9
+            },
+            "interests": [
+                "JavaScript",
+                "Three.js",
+                "WebGL",
+                "Игры"
+            ],
+            "status": "looking_for_hackathon",
+            "statusText": "Делаю 3D визуализацию",
+            "bio": "Новичок в ГИС, но хорошо знаю WebGL. Хочу визуализировать рельеф в 3D. Нужны данные и идеи."
+        },
+        {
+            "id": "user_6",
+            "name": "Динара А.",
+            "avatar": "👩‍🏫",
+            "level": 8,
+            "archetype": "balanced",
+            "faculty": "ФМЭиИТ",
+            "specialization": "ГИС и дистанционное зондирование",
+            "skills": {
+                "Self-Management": 8,
+                "Focus": 7,
+                "Communication": 7,
+                "Critical-Thinking": 8,
+                "Reflection": 7,
+                "Adaptability": 6
+            },
+            "interests": [
+                "Remote Sensing",
+                "Google Earth Engine",
+                "NDVI",
+                "Сельское хозяйство"
+            ],
+            "status": "looking_for_project",
+            "statusText": "Работаю над научной статьей",
+            "bio": "Магистрант. Занимаюсь мониторингом посевов по спутниковым данным. Ищу соавтора для статьи."
+        }
+    ],
+    "statuses": {
+        "looking_for_hackathon": {
+            "label": "🚀 Ищу команду на хакатон",
+            "color": "#06b6d4"
+        },
+        "looking_for_mentor": {
+            "label": "🎓 Ищу наставника",
+            "color": "#a855f7"
+        },
+        "looking_for_project": {
+            "label": "💼 Ищу проект",
+            "color": "#3b82f6"
+        },
+        "looking_for_review": {
+            "label": "🔍 Ищу Code Review",
+            "color": "#10b981"
+        }
+    },
+    "matchMessages": [
+        "Отличное дополнение! {name} силён там, где у тебя зона роста.",
+        "Идеальный тандем: твои {strong} + {name}'s {their_strong}.",
+        "{name} ищет именно твои навыки для проекта!",
+        "Комплементарный матч! Вместе вы закроете все зоны."
+    ]
+}
